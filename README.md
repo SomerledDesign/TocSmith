@@ -2,6 +2,8 @@
 
 Forge useful navigation into PDFs that shipped without it.
 
+More from Somerled Design, including electronics kits, at [shop.somerled.design](https://shop.somerled.design).
+
 I like PDFs to include bookmarks. The problem is that manuals and books
 downloaded from the web often have selectable text and a printed table of
 contents, but no usable sidebar outline. TocSmith turns that existing structure
